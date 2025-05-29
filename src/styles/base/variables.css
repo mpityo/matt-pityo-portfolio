@@ -1,0 +1,9 @@
+:root {
+    --primary-color: #37322F;
+    --secondary-color: #BF211E;
+    --tertiary-color: #5FBFA2;
+    --link-color: #19849F;
+    --glass-bg: rgba(255, 255, 255, 0.1);
+    --glass-border: rgba(255, 255, 255, 0.2);
+    --backdrop-blur: blur(10px);
+  }

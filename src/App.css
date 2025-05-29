@@ -5,6 +5,9 @@
   --link-color: #19849F;
 }
 
+@import './styles/base/variables.css';
+@import './styles/components/three.css';
+
 a {
   color: var(--link-color);
   text-decoration: none;

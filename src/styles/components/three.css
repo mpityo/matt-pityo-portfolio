@@ -1,0 +1,75 @@
+.app.mode-3d {
+    height: 100vh;
+    overflow: hidden;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  }
+  
+  .nav-3d-overlay {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    z-index: 100;
+    display: flex;
+    gap: 20px;
+  }
+  
+  .nav-3d-button {
+    background: var(--glass-bg);
+    color: white;
+    border: 1px solid var(--glass-border);
+    padding: 10px 20px;
+    border-radius: 25px;
+    cursor: pointer;
+    text-transform: capitalize;
+    backdrop-filter: var(--backdrop-blur);
+    transition: all 0.3s ease;
+  }
+  
+  .nav-3d-button:hover,
+  .nav-3d-button.active {
+    background: var(--link-color);
+    transform: translateY(-2px);
+  }
+  
+  .project-card-3d {
+    width: 180px;
+    padding: 10px;
+    background: rgba(255,255,255,0.9);
+    border-radius: 10px;
+    text-align: center;
+    font-size: 12px;
+    cursor: pointer;
+    backdrop-filter: var(--backdrop-blur);
+    transition: all 0.3s ease;
+  }
+  
+  .tool-tag {
+    background: #e0e0e0;
+    padding: 2px 6px;
+    border-radius: 10px;
+    font-size: 10px;
+    margin: 2px;
+    display: inline-block;
+  }
+  
+  .featured-badge {
+    background: var(--link-color);
+    color: white;
+    padding: 2px 8px;
+    border-radius: 10px;
+    font-size: 10px;
+  }
+  
+  .mode-toggle {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    z-index: 101;
+    background: var(--glass-bg);
+    color: white;
+    border: 1px solid var(--glass-border);
+    padding: 10px 15px;
+    border-radius: 20px;
+    cursor: pointer;
+    backdrop-filter: var(--backdrop-blur);
+  }
