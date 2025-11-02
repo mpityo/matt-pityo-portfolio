@@ -24,7 +24,7 @@ function Projects() {
       featured: true,
     },
     {
-        name: "Depp Thoughts (A social media example application)",
+        name: "Deep Thoughts (A social media example application)",
         github: "deep-thoughts",
         deployment: "https://social-media-ex.herokuapp.com/",
         tools: [
